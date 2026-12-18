@@ -66,10 +66,27 @@ function validQuantity(quantity, inCart, stock) {
   return Number.isInteger(quantity) && quantity >= 1 && quantity + inCart <= stock;
 }
 
+// 先检验全部数量，再保存一次，防止套装只加入一部分。
+function addProductsToCart(items) {
+  const cart = getCart() || [];
+  for (const { product, quantity } of items) {
+    const inCart = cart.find((row) => row.id === product.id)?.qty || 0;
+    if (!validQuantity(quantity, inCart, product.stock)) {
+      return { product, available: Math.max(0, product.stock - inCart) };
+    }
+    const item = cart.find((row) => row.id === product.id);
+    if (item) item.qty += quantity;
+    else cart.push({ id: product.id, qty: quantity });
+  }
+  saveCart(cart);
+  return null;
+}
+
 function productCard(product) {
   return `<article class="product-card">
   <a class="product-media" href="detail.html?id=${product.id}"><img src="${product.image}" alt="${escapeHTML(product.name)}" width="480" height="360" loading="lazy"></a>
-  <div class="product-info"><p class="eyebrow">${categories[product.category]}</p><h3><a href="detail.html?id=${product.id}">${escapeHTML(product.name)}</a></h3><strong>${money(product.price)}</strong></div></article>`;
+  <div class="product-info"><p class="eyebrow">${categories[product.category]}</p><h3><a href="detail.html?id=${product.id}">${escapeHTML(product.name)}</a></h3><div class="card-bottom"><strong>${money(product.price)}</strong>${$one("#compare-tray") ?
+    `<button type="button" class="compare-pick" data-compare="${product.id}" aria-pressed="false">对比</button>` : ""}</div></div></article>`;
 }
 
 function renderCatalog(products, emptyMessage = "当前没有商品。") {
@@ -80,6 +97,7 @@ function renderCatalog(products, emptyMessage = "当前没有商品。") {
       || `<p class="empty">${emptyMessage}</p>`;
     const nav = $one("#pages");
     nav.replaceChildren();
+    document.dispatchEvent(new Event("nova:catalog-rendered"));
     if (pageCount < 2) return;
     for (let number = 1; number <= pageCount; number++) {
       const button = document.createElement("button");

@@ -20,3 +20,17 @@ Windows 安装 Python 3 后，双击 `start-local.cmd`，然后打开 <http://12
 - `json` 存放商品、演示账户和页脚信息。金额用整数分表示。
 - `vendor` 包含 Bootstrap、jQuery 和 toastr 及其许可证。商品照片由 ImageGen 生成并压缩为 WebP。
 - 登录、注册和购物车演示数据保存在当前浏览器的本地存储。订单确认无真实付款，其他设备无法共享这些数据。清除该站点数据即可重置演示。
+
+## 桌搭工作台与小诺
+
+- 首页的三套场景图可以点热点查商品。预算表单和小诺共用实际商品数据。
+- 首页、分类和搜索的「对比」支持同类 2–3 款。详情页可切换商品图片、查看部分商品的短片，并用演示账户发表本机评价。
+- 小诺默认在浏览器内理解场景、预算和选购偏好。可以试「800 元以内，学习用，想要无线鼠标」，再输入「预算改成 1000，键盘换白色」。
+- 套装加购先检查所有商品的剩余库存，再一次写入购物车。示例评价有明确标识，自己发表的内容保存在当前浏览器。
+
+## 部署可选的 DeepSeek 模式
+
+1. 在 `worker` 目录使用 Wrangler 登录 Cloudflare 并运行 `npx wrangler deploy`。
+2. 运行 `npx wrangler secret put DEEPSEEK_API_KEY` 和 `npx wrangler secret put DEMO_CODE`，按终端的隐藏提示输入密钥和演示码。密钥和演示码只配置在 Worker。
+3. 把 Worker 的 HTTPS 地址加上 `/recommend` 写入 `json/assistant.json` 的 `endpoint`，然后发布静态站。若更换网站域名，调整 Worker 的 `SITE_ORIGIN`。
+4. 在在线站打开小诺的 DeepSeek 模式，输入演示码后发送需求。暂未配置服务、未解锁或调用失败时，搭配可在浏览器本地运行。

@@ -7,7 +7,16 @@
     "price": 49900,
     "stock": 18,
     "description": "包耳式耳罩与主动降噪，适合通勤和专注工作。",
-    "image": "assets/p01.webp"
+    "image": "assets/p01.webp",
+    "spec": [
+      "头戴式",
+      "蓝牙",
+      "通勤、学习"
+    ],
+    "features": [
+      "无线",
+      "降噪"
+    ]
   },
   {
     "id": 2,
@@ -17,7 +26,13 @@
     "price": 35900,
     "stock": 24,
     "description": "75% 紧凑布局，保留方向键与常用功能键。",
-    "image": "assets/p02.webp"
+    "image": "assets/p02.webp",
+    "spec": [
+      "75%",
+      "USB 有线",
+      "办公、学习"
+    ],
+    "features": []
   },
   {
     "id": 3,
@@ -27,7 +42,15 @@
     "price": 19900,
     "stock": 32,
     "description": "贴合右手的握持曲线，适合长时间办公。",
-    "image": "assets/p03.webp"
+    "image": "assets/p03.webp",
+    "spec": [
+      "右手人体工学",
+      "2.4 GHz",
+      "办公、学习"
+    ],
+    "features": [
+      "无线"
+    ]
   },
   {
     "id": 4,
@@ -37,7 +60,16 @@
     "price": 25900,
     "stock": 15,
     "description": "便携体积与织物外壳，适合书桌和出行。",
-    "image": "assets/p04.webp"
+    "image": "assets/p04.webp",
+    "spec": [
+      "便携式",
+      "蓝牙",
+      "户外、桌面"
+    ],
+    "features": [
+      "无线",
+      "便携"
+    ]
   },
   {
     "id": 5,
@@ -47,7 +79,17 @@
     "price": 29900,
     "stock": 20,
     "description": "轻巧入耳设计，搭配口袋尺寸的充电盒。",
-    "image": "assets/p05.webp"
+    "image": "assets/p05.webp",
+    "spec": [
+      "真无线入耳",
+      "蓝牙",
+      "通勤、出行"
+    ],
+    "features": [
+      "无线",
+      "便携",
+      "白色"
+    ]
   },
   {
     "id": 6,
@@ -57,7 +99,15 @@
     "price": 39900,
     "stock": 20,
     "description": "浅色键帽与紧凑布局，搭配简洁桌面。",
-    "image": "assets/p06.webp"
+    "image": "assets/p06.webp",
+    "spec": [
+      "75%",
+      "USB 有线",
+      "办公、学习"
+    ],
+    "features": [
+      "白色"
+    ]
   },
   {
     "id": 7,
@@ -67,7 +117,17 @@
     "price": 12900,
     "stock": 22,
     "description": "低轮廓外壳，方便放入随身电脑包。",
-    "image": "assets/p07.webp"
+    "image": "assets/p07.webp",
+    "spec": [
+      "对称低轮廓",
+      "蓝牙、2.4 GHz",
+      "出行、办公"
+    ],
+    "features": [
+      "无线",
+      "便携",
+      "白色"
+    ]
   },
   {
     "id": 8,
@@ -77,7 +137,16 @@
     "price": 32900,
     "stock": 17,
     "description": "暖白色外壳，小巧机身适合桌面摆放。",
-    "image": "assets/p08.webp"
+    "image": "assets/p08.webp",
+    "spec": [
+      "紧凑桌面式",
+      "蓝牙",
+      "影音、办公"
+    ],
+    "features": [
+      "无线",
+      "白色"
+    ]
   },
   {
     "id": 9,
@@ -87,7 +156,16 @@
     "price": 45900,
     "stock": 16,
     "description": "深蓝配色与柔软头梁，适合长时听音。",
-    "image": "assets/p09.webp"
+    "image": "assets/p09.webp",
+    "spec": [
+      "头戴式",
+      "蓝牙",
+      "影音、学习"
+    ],
+    "features": [
+      "无线",
+      "蓝色"
+    ]
   },
   {
     "id": 10,
@@ -97,7 +175,15 @@
     "price": 42900,
     "stock": 18,
     "description": "蓝黑双色键帽，支持常用办公键位。",
-    "image": "assets/p10.webp"
+    "image": "assets/p10.webp",
+    "spec": [
+      "75%",
+      "USB 有线",
+      "办公、学习"
+    ],
+    "features": [
+      "蓝色"
+    ]
   },
   {
     "id": 11,
@@ -107,7 +193,16 @@
     "price": 21900,
     "stock": 23,
     "description": "深蓝防滑外壳，支持日常办公与学习。",
-    "image": "assets/p11.webp"
+    "image": "assets/p11.webp",
+    "spec": [
+      "右手人体工学",
+      "2.4 GHz",
+      "办公、游戏"
+    ],
+    "features": [
+      "无线",
+      "蓝色"
+    ]
   },
   {
     "id": 12,
@@ -117,6 +212,15 @@
     "price": 36900,
     "stock": 12,
     "description": "靛蓝色织物面板，适合近距离桌面聆听。",
-    "image": "assets/p12.webp"
+    "image": "assets/p12.webp",
+    "spec": [
+      "桌面式",
+      "蓝牙",
+      "影音、书房"
+    ],
+    "features": [
+      "无线",
+      "蓝色"
+    ]
   }
 ]

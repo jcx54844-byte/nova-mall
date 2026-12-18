@@ -1,0 +1,11 @@
+name = "nova-desk-assistant"
+main = "index.mjs"
+compatibility_date = "2026-12-18"
+
+[vars]
+SITE_ORIGIN = "https://jcx54844-byte.github.io"
+
+[[ratelimits]]
+name = "DEMO_LIMITER"
+namespace_id = "812016"
+simple = { limit = 12, period = 60 }
