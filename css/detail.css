@@ -1,0 +1,8 @@
+.breadcrumb { margin-bottom: 14px; color: var(--muted); }
+.detail-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(20px, 5vw, 68px); align-items: center; }
+.detail-photo { border-radius: 12px; overflow: hidden; background: #bfcee0; }
+.detail-photo img { width: 100%; }
+.detail-price { color: var(--blue); font-size: 1.85rem; font-weight: 800; }
+#buy { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin: 12px 0; }
+#quantity { width: 72px; border: 1px solid #aab6c9; border-radius: 7px; padding: 8px; }
+@media(max-width: 680px) { .detail-grid { grid-template-columns: 1fr; } }

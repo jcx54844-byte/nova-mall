@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NOVA 数码商城，Web 前端课程模拟项目。">
+  <title>搜索商品 | NOVA 数码商城</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/toastr.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/search.css">
+  <script defer src="vendor/jquery.min.js"></script>
+  <script defer src="vendor/toastr.min.js"></script>
+  <script defer src="js/base.js"></script>
+  <script defer src="js/search.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html" aria-label="NOVA 数码商城首页"><span class="brand-mark">N</span>NOVA<span class="brand-dot">.</span></a>
+    <nav aria-label="主导航"><a href="index.html">首页</a><details class="categories"><summary>商品分类</summary><div><a href="list.html">全部商品</a><a href="list.html?category=audio">耳机</a><a href="list.html?category=keyboard">键盘</a><a href="list.html?category=mouse">鼠标</a><a href="list.html?category=speaker">音箱</a></div></details></nav>
+    <form class="search" action="search.html"><input aria-label="搜索商品" name="q" maxlength="80" placeholder="搜索耳机、键盘、鼠标…" required><button aria-label="搜索" type="submit">⌕</button></form>
+    <div class="account-nav"><a id="account" href="login.html">登录</a><a href="cart.html">购物车 <span id="cart-count" aria-label="购物车数量">0</span></a></div>
+  </div>
+</header>
+<main id="main"><section class="wrap page-section"><p class="eyebrow">SEARCH</p><h1>搜索商品</h1><p id="result-summary" class="muted"></p><div id="products" class="product-grid" aria-live="polite"></div><nav id="pages" class="pages" aria-label="商品分页"></nav></section></main>
+<footer class="site-foot"><div class="wrap foot-row"><a class="brand" href="index.html">NOVA<span class="brand-dot">.</span></a><span>课程模拟商城 · 请勿输入真实凭据或收货信息</span><span id="course"></span></div></footer>
+</body>
+</html>

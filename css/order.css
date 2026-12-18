@@ -1,0 +1,9 @@
+.order-section { padding: 18px; border: 1px solid var(--line); background: white; border-radius: 10px; margin-bottom: 14px; }
+.order-section h2 { font-size: 1.2rem; }
+.address, .order-row { display: flex; align-items: start; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.address input { margin-top: 5px; accent-color: var(--blue); }
+.order-row { justify-content: space-between; }
+.summary > a:not(.button) { display: block; margin-top: 10px; }
+#receipt { border: 1px solid var(--line); border-radius: 12px; max-width: calc(100% - 26px); padding: 20px; color: var(--ink); }
+#receipt::backdrop { background: #101c32a0; }
+#receipt h2 { font-size: 1.45rem; }

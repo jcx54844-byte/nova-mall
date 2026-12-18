@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "sku": "NV-001",
+    "name": "Pulse 01 降噪耳机",
+    "category": "audio",
+    "price": 49900,
+    "stock": 18,
+    "description": "包耳式耳罩与主动降噪，适合通勤和专注工作。",
+    "image": "assets/p01.webp"
+  },
+  {
+    "id": 2,
+    "sku": "NV-002",
+    "name": "Type 75 机械键盘",
+    "category": "keyboard",
+    "price": 35900,
+    "stock": 24,
+    "description": "75% 紧凑布局，保留方向键与常用功能键。",
+    "image": "assets/p02.webp"
+  },
+  {
+    "id": 3,
+    "sku": "NV-003",
+    "name": "Glide Pro 无线鼠标",
+    "category": "mouse",
+    "price": 19900,
+    "stock": 32,
+    "description": "贴合右手的握持曲线，适合长时间办公。",
+    "image": "assets/p03.webp"
+  },
+  {
+    "id": 4,
+    "sku": "NV-004",
+    "name": "Beat Mini 便携音箱",
+    "category": "speaker",
+    "price": 25900,
+    "stock": 15,
+    "description": "便携体积与织物外壳，适合书桌和出行。",
+    "image": "assets/p04.webp"
+  },
+  {
+    "id": 5,
+    "sku": "NV-005",
+    "name": "Pulse Air 真无线耳机",
+    "category": "audio",
+    "price": 29900,
+    "stock": 20,
+    "description": "轻巧入耳设计，搭配口袋尺寸的充电盒。",
+    "image": "assets/p05.webp"
+  },
+  {
+    "id": 6,
+    "sku": "NV-006",
+    "name": "Type Snow 机械键盘",
+    "category": "keyboard",
+    "price": 39900,
+    "stock": 20,
+    "description": "浅色键帽与紧凑布局，搭配简洁桌面。",
+    "image": "assets/p06.webp"
+  },
+  {
+    "id": 7,
+    "sku": "NV-007",
+    "name": "Glide Go 便携鼠标",
+    "category": "mouse",
+    "price": 12900,
+    "stock": 22,
+    "description": "低轮廓外壳，方便放入随身电脑包。",
+    "image": "assets/p07.webp"
+  },
+  {
+    "id": 8,
+    "sku": "NV-008",
+    "name": "Beat Sand 桌面音箱",
+    "category": "speaker",
+    "price": 32900,
+    "stock": 17,
+    "description": "暖白色外壳，小巧机身适合桌面摆放。",
+    "image": "assets/p08.webp"
+  },
+  {
+    "id": 9,
+    "sku": "NV-009",
+    "name": "Pulse Night 无线耳机",
+    "category": "audio",
+    "price": 45900,
+    "stock": 16,
+    "description": "深蓝配色与柔软头梁，适合长时听音。",
+    "image": "assets/p09.webp"
+  },
+  {
+    "id": 10,
+    "sku": "NV-010",
+    "name": "Type Ocean 机械键盘",
+    "category": "keyboard",
+    "price": 42900,
+    "stock": 18,
+    "description": "蓝黑双色键帽，支持常用办公键位。",
+    "image": "assets/p10.webp"
+  },
+  {
+    "id": 11,
+    "sku": "NV-011",
+    "name": "Glide Blue 无线鼠标",
+    "category": "mouse",
+    "price": 21900,
+    "stock": 23,
+    "description": "深蓝防滑外壳，支持日常办公与学习。",
+    "image": "assets/p11.webp"
+  },
+  {
+    "id": 12,
+    "sku": "NV-012",
+    "name": "Beat Deep 桌面音箱",
+    "category": "speaker",
+    "price": 36900,
+    "stock": 12,
+    "description": "靛蓝色织物面板，适合近距离桌面聆听。",
+    "image": "assets/p12.webp"
+  }
+]

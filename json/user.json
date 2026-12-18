@@ -1,0 +1,27 @@
+[
+  {
+    "username": "demo1",
+    "name": "演示同学",
+    "password": "2022@usx"
+  },
+  {
+    "username": "demo2",
+    "name": "张小星",
+    "password": "2022@usx"
+  },
+  {
+    "username": "demo3",
+    "name": "林小雨",
+    "password": "2022@usx"
+  },
+  {
+    "username": "demo4",
+    "name": "陈小北",
+    "password": "2022@usx"
+  },
+  {
+    "username": "demo5",
+    "name": "周小宁",
+    "password": "2022@usx"
+  }
+]
